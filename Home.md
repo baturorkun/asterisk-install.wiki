@@ -10,11 +10,11 @@ Non-interactive installation.
 * SPANDSP
 * Asterisk
 
-USAGE:
+**USAGE**
 
-./asterisk-install.sh [ --with-dahdi ---with-libpri --with-fax --with-nettools ]"
+`./asterisk-install.sh [ --with-dahdi ---with-libpri --with-fax --with-nettools ]`
 
-PARAMETERS:
+**PARAMETERS**
 
 ASTERISK_VERSION="13"
 

@@ -2,7 +2,7 @@ Welcome to the asterisk-install wiki!
 
 This script is to install a single command "Asterisk" setup.
 
-Non-interactive installation.
+Non-interactive installation packages:
 
 * MySQL
 * DAHDI Driver
